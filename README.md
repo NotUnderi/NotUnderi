@@ -58,6 +58,8 @@ Finnish vehicle registration information.
 
 `Python` `REST API` `Discord`
 
+[Project details](https://heiniset.fi/rekkari.html)
+
 </td>
 </tr>
 </table>
